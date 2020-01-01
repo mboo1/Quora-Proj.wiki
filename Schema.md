@@ -49,12 +49,12 @@
 
 `Topics/Questions Joins Table`
 
-`Comments`
-
 | Column Name        | Datatype |Details                   |
 | :-------------   |:-----------:| :-----                  |
-| id              | integer     | not null, primary key    |
-| body            | string      | not null                 |
-| author_id       | integer     | not null, foreign key    |
+| topic_id        | integer     | not null, foreign key    |
 | question_id     | integer     | not null, foreign key    |
 | created_at      | datetime    | not null                 |
+| updated_at      | datetime    | not null                 |
+
+* topic_id references `tags/topics`
+* question_id references `questions`

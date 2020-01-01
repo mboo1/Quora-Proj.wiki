@@ -1,4 +1,4 @@
-`Users`
+**`Users`**
 
 | Column Name        | Datatype |Details                   |
 | :-------------   |:-----------:| :-----                  |
@@ -11,7 +11,7 @@
 | updated_at      | datetime    | not null                 |
 
 
-`Questions`
+**`Questions`**
 
 | Column Name        | Datatype |Details                   |
 | :-------------   |:-----------:| :-----                  |
@@ -24,7 +24,7 @@
 
 * author_id references `users`
 
-`Comments`
+**`Comments`**
 
 | Column Name        | Datatype |Details                   |
 | :-------------   |:-----------:| :-----                  |
@@ -38,7 +38,7 @@
 * author_id references `users`
 * question_id references `questions`
 
-`Tags/Topics`
+**`Tags/Topics`**
 
 | Column Name        | Datatype |Details                   |
 | :-------------   |:-----------:| :-----                  |
@@ -47,7 +47,7 @@
 | created_at      | datetime    | not null                 |
 | updated_at      | datetime    | not null                 |
 
-`Topics/Questions Joins Table`
+**`Topics/Questions Joins Table`**
 
 | Column Name        | Datatype |Details                   |
 | :-------------   |:-----------:| :-----                  |

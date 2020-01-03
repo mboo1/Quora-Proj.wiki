@@ -24,7 +24,7 @@
 
 * author_id references `users`
 
-### **`comments`**
+### **`answers`**
 
 | Column Name        | Datatype |Details                   |
 | :-------------   |:-----------:| :-----                  |
@@ -38,7 +38,7 @@
 * author_id references `users`
 * question_id references `questions`
 
-### **`tags/topics`**
+### **`topics`**
 
 | Column Name        | Datatype |Details                   |
 | :-------------   |:-----------:| :-----                  |
@@ -56,5 +56,5 @@
 | created_at      | datetime    | not null                 |
 | updated_at      | datetime    | not null                 |
 
-* topic_id references `tags/topics`
+* topic_id references `topics`
 * question_id references `questions`

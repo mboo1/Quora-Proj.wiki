@@ -40,38 +40,40 @@
         id: 1,
         body: "it was Kristen Shepherd",
         authorId: 4,
-
-        answerIds: [4,3,1]
+        questionId: 3,
       },
       2: {
         id: 2,
-        title: "How is babby formed?"
-        body: "how is babby formed?",
-        authorId: 25,
-        answerIds: [6,8,10]
+        body: "Can't tell you"
+        authorId: 2,
+        questionId: 2
       },
     }
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+    topics: {
+      1: {
+        title: "philosophy"
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+      4: {
+        title: "science"
       },
     }
   },
+   topic/question associations: {
+     1: {
+        topic: 2,
+        question: 3
+     }
+     2: {
+        topic: 5,
+        question: 7
+     }
+   }
   ui: {
     loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    questionForm: ["Question title cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 6 }
 }

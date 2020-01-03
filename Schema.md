@@ -47,7 +47,7 @@
 | created_at      | datetime    | not null                 |
 | updated_at      | datetime    | not null                 |
 
-### **`topics/questions joins table`**
+### **`topics joins table`**
 
 | Column Name        | Datatype |Details                   |
 | :-------------   |:-----------:| :-----                  |

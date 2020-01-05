@@ -16,16 +16,16 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-*`/index`
+* `/index`
   * `QuestionIndex`
     * `QuestionIndexItem`
-*`/users/:userId`
-  *`Profile`
-*`/questions/new
-  *`QuestionForm`
-*`/questions/:questionId`
-  *`QuestionShow`
-  *`AnswerIndex`
-    *`AnswerIndexItem`
-*`/questions/:questionId/edit`
-  *`QuestionForm`
+* `/users/:userId`
+  * `Profile`
+* `/questions/new`
+  * `QuestionForm`
+* `/questions/:questionId`
+  * `QuestionShow`
+  * `AnswerIndex`
+    * `AnswerIndexItem`
+* `/questions/:questionId/edit`
+  * `QuestionForm`

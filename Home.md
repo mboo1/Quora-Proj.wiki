@@ -2,7 +2,7 @@ Welcome to the Quora-Proj wiki!
 
 # Quora-Proj Design Documents
 
-Quora Live
+[Live Project](https://quorafordogs.herokuapp.com/?#/)
 
 * [MVP List](https://github.com/mboo1/Quora-Proj/wiki/mvp-list)
 * [Schema](https://github.com/mboo1/Quora-Proj/wiki/Schema)
